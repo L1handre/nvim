@@ -56,7 +56,7 @@ return {
 				"prettierd",
 				"stylua",
 				"ruff",
-				"eslint-lsp"
+				"eslint-lsp",
 			},
 			auto_update = false,
 			run_on_start = true,
@@ -81,36 +81,6 @@ return {
 	},
 	{
 		"neovim/nvim-lspconfig",
-		config = function()
-			vim.lsp.config.lua_ls = {
-				settings = {
-					Lua = {
-						diagnostics = { globals = { "vim" } },
-					},
-				},
-			}
-
-			vim.lsp.config.pylsp = {
-				settings = {
-					pylsp = {
-						plugins = {
-							rope_refactor = { enabled = true },
-							rope_autoimport = { enabled = false },
-							rope_completion = { enabled = false },
-
-							autopep8 = { enabled = false },
-							flake8 = { enabled = false },
-							mccabe = { enabled = false },
-							preload = { enabled = false },
-							pycodestyle = { enabled = false },
-							pyflakes = { enabled = false },
-							pylint = { enabled = false },
-							yapf = { enabled = false },
-						},
-					},
-				},
-			}
-		end,
 		keys = {
 			{
 				"<leader>rn",

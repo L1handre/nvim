@@ -64,3 +64,43 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 })
 
 vim.cmd.colorscheme("tokyonight-moon")
+
+vim.lsp.config("basedpyright", {
+	settings = {
+		basedpyright = {
+			analysis = {
+				diagnosticMode = "workspace",
+			},
+		},
+	},
+})
+
+vim.lsp.config("pylsp", {
+	settings = {
+		pylsp = {
+			plugins = {
+				jedi_completion = { enabled = false },
+				jedi_hover = { enabled = false },
+				jedi_signature_help = { enabled = false },
+				jedi_definition = { enabled = false },
+				jedi_references = { enabled = false },
+				jedi_type_definition = { enabled = false },
+				jedi_symbols = { enabled = false },
+				jedi_rename = { enabled = false },
+
+				pycodestyle = { enabled = false },
+				pyflakes = { enabled = false },
+				mccabe = { enabled = false },
+				flake8 = { enabled = false },
+				pylint = { enabled = false },
+				pydocstyle = { enabled = false },
+
+				autopep8 = { enabled = false },
+				yapf = { enabled = false },
+
+				rope_completion = { enabled = true },
+				rope_autoimport = { enabled = false },
+			},
+		},
+	},
+})
