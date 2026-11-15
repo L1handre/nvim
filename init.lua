@@ -13,6 +13,10 @@ vim.opt.shiftwidth = 2
 vim.opt.tabstop = 2
 vim.opt.fileformats = { "unix", "dos" }
 vim.opt.pumheight = 10
+vim.opt.foldmethod = "expr"
+vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+vim.opt.foldlevel = 99
+vim.opt.foldlevelstart = 99
 
 vim.g.python_indent = {
 	open_paren = 4,
