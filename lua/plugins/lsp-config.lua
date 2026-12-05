@@ -52,11 +52,14 @@ return {
 		opts = {
 			ensure_installed = {
 				"tree-sitter-cli",
+				-- Linters, Formatters
 				"prettier",
 				"prettierd",
 				"stylua",
 				"ruff",
 				"eslint-lsp",
+				-- DAP
+				"debugpy"
 			},
 			auto_update = false,
 			run_on_start = true,
