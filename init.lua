@@ -1,6 +1,8 @@
 vim.opt.laststatus = 3
 
 require("config.lazy")
+require("keymaps")
+require("autocmd")
 
 vim.g.mapleader = " "
 vim.g.neovide_floating_shadow = false
@@ -42,22 +44,6 @@ require("vim._core.ui2").enable({
 		},
 	},
 })
-
-local map = vim.keymap.set
-
-map("n", "<leader>w", "<C-w>")
-map("n", "<leader>bd", "<CMD>bd!<CR>", { desc = "Kill Buffer" })
-map("t", "<Esc>", [[<C-\><C-n>]], { desc = "Exit terminal mode" })
-
-map("n", "K", function()
-	vim.lsp.buf.hover({
-		-- Top-left, top, top-right, right, bottom-right, bottom, bottom-left, left
-		border = { " ", " ", " ", " ", " ", " ", " ", " " },
-		max_width = 80,
-		max_height = 20,
-	})
-end, { desc = "LSP Hover with Invisible Padding" })
-
 
 vim.api.nvim_create_augroup("unmute_text_for_diagnostic_unnecessary", { clear = true })
 vim.api.nvim_create_autocmd("ColorScheme", {
