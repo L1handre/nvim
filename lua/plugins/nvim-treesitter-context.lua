@@ -36,5 +36,9 @@ return {
 			desc = "Smart Treesitter Context / Jump Back",
 			silent = true,
 		})
+		vim.keymap.set("n", "]u", smart_treesitter_context_up, {
+			desc = "Smart Treesitter Context / Jump Back",
+			silent = true,
+		})
 	end,
 }
