@@ -12,6 +12,7 @@ return {
 		vim.g.loaded_netrwPlugin = 1
 	end,
 	opts = {
+		close_if_last_window = true,
 		filesystem = {
 			follow_current_file = {
 				enabled = true,
