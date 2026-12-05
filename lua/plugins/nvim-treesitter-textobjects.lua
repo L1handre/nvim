@@ -29,10 +29,10 @@ return {
 			end)
 		end
 
-		local map_swap = function(keys, fn, query)
+		local map_swap = function(keys, fn, query, desc)
 			vim.keymap.set("n", keys, function()
 				swap[fn](query, "textobjects")
-			end)
+			end, { desc = desc })
 		end
 
 		map_select("am", "@function.outer")
@@ -88,12 +88,12 @@ return {
 		map_move("[L", "goto_previous_end", "@assignment.lhs")
 		map_move("[V", "goto_previous_end", "@assignment.rhs")
 
-		map_swap("<leader>sm", "swap_next", "@function.outer")
-		map_swap("<leader>sa", "swap_next", "@parameter.inner")
-		map_swap("<leader>sk", "swap_next", "@assignment.outer")
+		map_swap("<leader>sm", "swap_next", "@function.outer", "Swap next function")
+		map_swap("<leader>sa", "swap_next", "@parameter.inner", "Swap next parameter")
+		map_swap("<leader>sk", "swap_next", "@assignment.outer", "Swap next assignment")
 
-		map_swap("<leader>sM", "swap_previous", "@function.outer")
-		map_swap("<leader>sA", "swap_previous", "@parameter.inner")
-		map_swap("<leader>sK", "swap_previous", "@assignment.outer")
+		map_swap("<leader>sM", "swap_previous", "@function.outer", "Swap previous function")
+		map_swap("<leader>sA", "swap_previous", "@parameter.inner", "Swap previous parameter")
+		map_swap("<leader>sK", "swap_previous", "@assignment.outer", "Swap previous assignment")
 	end,
 }
