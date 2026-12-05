@@ -59,6 +59,7 @@ vim.lsp.config("basedpyright", {
 		basedpyright = {
 			analysis = {
 				diagnosticMode = "workspace",
+				autoImportCompletions = true,
 			},
 		},
 	},
@@ -87,7 +88,7 @@ vim.lsp.config("pylsp", {
 				autopep8 = { enabled = false },
 				yapf = { enabled = false },
 
-				rope_completion = { enabled = true },
+				rope_completion = { enabled = false },
 				rope_autoimport = { enabled = false },
 			},
 		},
