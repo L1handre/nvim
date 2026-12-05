@@ -19,25 +19,25 @@ return {
 	end,
 	keys = {
 		{
-			"<leader>da",
+			"<leader>doa",
 			function()
 				require("doing").add()
 			end,
-			desc = "[D]oing: [A]dd",
+			desc = "Doing: Add",
 		},
 		{
-			"<leader>dn",
+			"<leader>don",
 			function()
 				require("doing").done()
 			end,
-			desc = "[D]oing: Do[n]e",
+			desc = "Doing: Done",
 		},
 		{
-			"<leader>de",
+			"<leader>doe",
 			function()
 				require("doing").edit()
 			end,
-			desc = "[D]oing: [E]dit",
+			desc = "Doing: Edit",
 		},
 	},
 }
