@@ -10,6 +10,7 @@ return {
 			css = { "prettierd", "prettier" },
 			html = { "prettierd", "prettier" },
 			json = { "prettierd", "prettier" },
+			jsonc = { "prettierd", "prettier" },
 			python = { "ruff_fix", "ruff_format", "ruff_organize_imports" },
 		},
 		format_on_save = {

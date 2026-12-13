@@ -14,6 +14,7 @@ return {
 			"html",
 			"css",
 			"scss",
+			"json",
 		})
 	end,
 }
