@@ -29,6 +29,9 @@ return {
 				-- filter = function(buf)
 				-- 	return vim.b[buf].neo_tree_source == "filesystem"
 				-- end,
+				wo = {
+					winhighlight = "",
+				},
 			},
 		},
 		right = {
